@@ -1,0 +1,14 @@
+C:\Users\Aluno.FATECITU\Desktop\Ds0904\bin\Debug\net10.0\Ds0904.exe
+C:\Users\Aluno.FATECITU\Desktop\Ds0904\bin\Debug\net10.0\Ds0904.deps.json
+C:\Users\Aluno.FATECITU\Desktop\Ds0904\bin\Debug\net10.0\Ds0904.runtimeconfig.json
+C:\Users\Aluno.FATECITU\Desktop\Ds0904\bin\Debug\net10.0\Ds0904.dll
+C:\Users\Aluno.FATECITU\Desktop\Ds0904\bin\Debug\net10.0\Ds0904.pdb
+C:\Users\Aluno.FATECITU\Desktop\Ds0904\obj\Debug\net10.0\Ds0904.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno.FATECITU\Desktop\Ds0904\obj\Debug\net10.0\Ds0904.AssemblyInfoInputs.cache
+C:\Users\Aluno.FATECITU\Desktop\Ds0904\obj\Debug\net10.0\Ds0904.AssemblyInfo.cs
+C:\Users\Aluno.FATECITU\Desktop\Ds0904\obj\Debug\net10.0\Ds0904.csproj.CoreCompileInputs.cache
+C:\Users\Aluno.FATECITU\Desktop\Ds0904\obj\Debug\net10.0\Ds0904.dll
+C:\Users\Aluno.FATECITU\Desktop\Ds0904\obj\Debug\net10.0\refint\Ds0904.dll
+C:\Users\Aluno.FATECITU\Desktop\Ds0904\obj\Debug\net10.0\Ds0904.pdb
+C:\Users\Aluno.FATECITU\Desktop\Ds0904\obj\Debug\net10.0\Ds0904.genruntimeconfig.cache
+C:\Users\Aluno.FATECITU\Desktop\Ds0904\obj\Debug\net10.0\ref\Ds0904.dll
